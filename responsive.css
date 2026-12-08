@@ -1,0 +1,4880 @@
+
+/* ==========================================
+   SHREE GARUDA CONSTRUCTION
+   FINAL RESPONSIVE HEADER CSS
+========================================== */
+
+
+/* ==========================================
+   TABLET: 768px - 1199px
+
+   LOGO | NAVIGATION | CONTACT
+   THREE SEPARATE CONTAINERS
+========================================== */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    .site-header {
+        width: 100%;
+        padding: 14px 0;
+    }
+
+    .header-shell {
+        width: calc(100% - 32px);
+        margin: 0 auto;
+
+        display: grid;
+
+        grid-template-columns:
+            76px
+            minmax(0, 1fr)
+            268px;
+
+        align-items: center;
+
+        gap: 10px;
+    }
+
+
+    /* LOGO CARD */
+
+    .brand-card {
+        width: 76px;
+        height: 86px;
+
+        padding: 4px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background: #FFFFFF;
+
+        border: 1px solid rgba(0, 0, 0, 0.07);
+        border-radius: 19px;
+
+        box-shadow: var(--shadow);
+    }
+
+    .brand-logo {
+        width: 100%;
+        height: 100%;
+
+        max-width: 70px;
+        max-height: 78px;
+
+        object-fit: contain;
+    }
+
+
+    /* NAVIGATION CARD */
+
+    .navigation-card {
+        width: 100%;
+        min-width: 0;
+        min-height: 76px;
+
+        padding: 0 13px;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        gap: clamp(8px, 1.1vw, 15px);
+
+        background: #FFFFFF;
+
+        border: 1px solid rgba(0, 0, 0, 0.07);
+        border-radius: 22px;
+
+        box-shadow: var(--shadow);
+    }
+
+    .nav-link {
+        flex: 0 1 auto;
+
+        padding: 10px 0;
+
+        font-size: clamp(11px, 1.15vw, 14px);
+
+        font-weight: 750;
+
+        white-space: nowrap;
+    }
+
+    .nav-link::after {
+        bottom: 1px;
+        height: 3px;
+    }
+
+
+    /* CONTACT CARD */
+
+    .contact-card {
+        width: 100%;
+        min-width: 0;
+        min-height: 76px;
+
+        padding: 8px 10px;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        gap: 8px;
+
+        background: #FFFFFF;
+
+        border: 1px solid rgba(0, 0, 0, 0.07);
+        border-radius: 22px;
+
+        box-shadow: var(--shadow);
+    }
+
+
+    /* PHONE NUMBER */
+
+    .phone-link {
+        min-width: 0;
+
+        display: inline-flex;
+        align-items: center;
+
+        gap: 6px;
+
+        font-size: clamp(10px, 1.1vw, 13px);
+
+        font-weight: 800;
+
+        white-space: nowrap;
+    }
+
+    .phone-icon {
+        width: 27px;
+        height: 27px;
+
+        flex: 0 0 27px;
+    }
+
+    .phone-icon svg {
+        width: 15px;
+        height: 15px;
+    }
+
+
+    /* GET STARTED */
+
+    .contact-card .get-started {
+        min-height: 42px;
+
+        padding: 0 11px;
+
+        gap: 5px;
+
+        flex: 0 0 auto;
+
+        font-size: clamp(10px, 1.05vw, 12px);
+    }
+
+    .arrow-icon {
+        width: 15px;
+        height: 15px;
+    }
+
+
+    /* HIDE MOBILE ELEMENTS */
+
+    .mobile-actions,
+    .mobile-menu {
+        display: none !important;
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE: BELOW 768px
+
+   LOGO CARD + CONTACT / MENU CARD
+========================================== */
+
+@media (max-width: 767px) {
+
+    .site-header {
+        width: 100%;
+        padding: 12px 0;
+
+        background: transparent;
+    }
+
+
+    /* MAIN HEADER WRAPPER */
+
+    .header-shell {
+        width: calc(100% - 24px);
+        margin: 0 auto;
+
+        display: grid;
+
+        grid-template-columns:
+            76px
+            minmax(0, 1fr);
+
+        align-items: center;
+
+        gap: 9px;
+    }
+
+
+    /* ======================================
+       LOGO CONTAINER
+    ====================================== */
+
+    .brand-card {
+        width: 76px;
+        height: 82px;
+
+        padding: 4px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        background: #FFFFFF;
+
+        border: 1px solid rgba(0, 0, 0, 0.07);
+
+        border-radius: 19px;
+
+        box-shadow: var(--shadow);
+    }
+
+    .brand-logo {
+        width: 100%;
+        height: 100%;
+
+        max-width: 69px;
+        max-height: 74px;
+
+        object-fit: contain;
+    }
+
+
+    /* HIDE DESKTOP NAVIGATION */
+
+    .navigation-card,
+    .contact-card {
+        display: none !important;
+    }
+
+
+    /* ======================================
+       PHONE + HAMBURGER CONTAINER
+
+       COMPACT WHITE CARD
+       ALIGNED TO THE RIGHT
+    ====================================== */
+
+    .mobile-actions {
+        width: fit-content;
+
+        min-width: 0;
+        min-height: 58px;
+
+        justify-self: end;
+
+        padding: 6px 9px;
+
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+
+        gap: 8px;
+
+        background: #FFFFFF;
+
+        border: 1px solid rgba(0, 0, 0, 0.07);
+
+        border-radius: 19px;
+
+        box-shadow: var(--shadow);
+    }
+
+
+    /* ======================================
+       PHONE NUMBER
+       ALWAYS VISIBLE
+    ====================================== */
+
+    .mobile-phone {
+        min-width: 0;
+        min-height: 42px;
+
+        padding: 0 3px;
+
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+
+        gap: 7px;
+
+        background: transparent;
+
+        border: none;
+        border-radius: 0;
+
+        box-shadow: none;
+
+        color: var(--black);
+
+        font-size: clamp(10px, 2.9vw, 12px);
+
+        font-weight: 800;
+
+        letter-spacing: -0.04em;
+
+        white-space: nowrap;
+    }
+
+
+    /* PHONE ICON */
+
+    .mobile-phone-icon {
+        width: 27px;
+        height: 27px;
+
+        flex: 0 0 27px;
+
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+
+        color: #FFFFFF;
+
+        background: var(--brand-red);
+
+        border-radius: 9px;
+    }
+
+    .mobile-phone-icon svg {
+        width: 15px;
+        height: 15px;
+    }
+
+
+    /* ======================================
+       HAMBURGER MENU
+    ====================================== */
+
+    .menu-toggle {
+        width: 38px;
+        height: 40px;
+
+        flex: 0 0 38px;
+
+        padding: 0;
+
+        display: inline-flex;
+
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: center;
+
+        gap: 5px;
+
+        background: transparent;
+
+        border: none;
+        border-radius: 10px;
+
+        box-shadow: none;
+
+        cursor: pointer;
+    }
+
+    .menu-toggle span {
+        width: 21px;
+        height: 2.5px;
+
+        display: block;
+
+        background: var(--brand-red);
+
+        border-radius: 99px;
+
+        transition:
+            transform 0.25s ease,
+            opacity 0.2s ease;
+    }
+
+
+    /* HAMBURGER TO CLOSE ANIMATION */
+
+    .menu-toggle[aria-expanded="true"] span:first-child {
+        transform: translateY(7.5px) rotate(45deg);
+    }
+
+    .menu-toggle[aria-expanded="true"] span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .menu-toggle[aria-expanded="true"] span:last-child {
+        transform: translateY(-7.5px) rotate(-45deg);
+    }
+
+
+    /* ======================================
+       MOBILE DROPDOWN MENU
+
+       SEPARATE WHITE CONTAINER
+       RIGHT ALIGNED
+    ====================================== */
+
+    .mobile-menu:not([hidden]) {
+        width: calc(100% - 24px);
+
+        max-width: 340px;
+
+        margin: 12px 12px 0 auto;
+
+        padding: 15px;
+
+        display: grid;
+
+        gap: 3px;
+
+        background: #FFFFFF;
+
+        border: 1px solid rgba(0, 0, 0, 0.07);
+
+        border-radius: 21px;
+
+        box-shadow:
+            0 14px 35px rgba(0, 0, 0, 0.11),
+            0 3px 8px rgba(0, 0, 0, 0.04);
+
+        animation: mobileMenuOpen 0.25s ease both;
+    }
+
+
+    .mobile-menu[hidden] {
+        display: none !important;
+    }
+
+
+    /* ======================================
+       MOBILE NAVIGATION LINKS
+    ====================================== */
+
+    .mobile-nav-link {
+        width: 100%;
+        min-height: 46px;
+
+        padding: 0 14px;
+
+        display: flex;
+        align-items: center;
+
+        color: var(--black);
+
+        font-size: 14px;
+        font-weight: 750;
+
+        border-radius: 11px;
+
+        transition:
+            background 0.2s ease,
+            color 0.2s ease;
+    }
+
+    .mobile-nav-link:hover,
+    .mobile-nav-link.is-active {
+        color: var(--brand-red);
+
+        background: rgba(253, 56, 54, 0.07);
+    }
+
+
+    /* ======================================
+       DROPDOWN CONTACT FOOTER
+    ====================================== */
+
+    .mobile-menu-footer {
+        width: 100%;
+
+        margin-top: 10px;
+
+        padding: 14px 5px 3px;
+
+        display: grid;
+
+        gap: 13px;
+
+        border-top: 1px solid rgba(0, 0, 0, 0.08);
+    }
+
+
+    /* PHONE NUMBER INSIDE MENU */
+
+    .mobile-menu-phone {
+        min-height: 38px;
+
+        display: inline-flex;
+        align-items: center;
+
+        gap: 10px;
+
+        color: var(--black);
+
+        font-size: 14px;
+
+        font-weight: 800;
+
+        white-space: nowrap;
+    }
+
+    .mobile-menu-phone .phone-icon {
+        width: 31px;
+        height: 31px;
+
+        flex: 0 0 31px;
+    }
+
+    .mobile-menu-phone .phone-icon svg {
+        width: 16px;
+        height: 16px;
+    }
+
+
+    /* GET STARTED BUTTON */
+
+    .mobile-get-started {
+        width: 100%;
+        min-height: 49px;
+
+        padding: 0 18px;
+
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        gap: 10px;
+
+        font-size: 14px;
+    }
+
+
+    /* DROPDOWN ANIMATION */
+
+    @keyframes mobileMenuOpen {
+
+        from {
+            opacity: 0;
+            transform: translateY(-7px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+    }
+
+}
+
+
+/* ==========================================
+   EXTRA SMALL MOBILE: 360px AND BELOW
+========================================== */
+
+@media (max-width: 360px) {
+
+    .header-shell {
+        width: calc(100% - 18px);
+
+        grid-template-columns:
+            66px
+            minmax(0, 1fr);
+
+        gap: 7px;
+    }
+
+
+    /* LOGO */
+
+    .brand-card {
+        width: 66px;
+        height: 74px;
+
+        border-radius: 17px;
+    }
+
+    .brand-logo {
+        max-width: 61px;
+        max-height: 66px;
+    }
+
+
+    /* CONTACT CARD */
+
+    .mobile-actions {
+        min-height: 54px;
+
+        padding: 5px 6px;
+
+        gap: 5px;
+
+        border-radius: 17px;
+    }
+
+
+    /* PHONE */
+
+    .mobile-phone {
+        gap: 5px;
+
+        font-size: 10px;
+    }
+
+    .mobile-phone-icon {
+        width: 24px;
+        height: 24px;
+
+        flex-basis: 24px;
+    }
+
+    .mobile-phone-icon svg {
+        width: 13px;
+        height: 13px;
+    }
+
+
+    /* HAMBURGER */
+
+    .menu-toggle {
+        width: 34px;
+        height: 38px;
+
+        flex-basis: 34px;
+    }
+
+    .menu-toggle span {
+        width: 19px;
+    }
+
+
+    /* DROPDOWN */
+
+    .mobile-menu:not([hidden]) {
+        width: calc(100% - 18px);
+
+        margin-right: 9px;
+
+        padding: 12px;
+    }
+
+}
+
+
+/* ==========================================
+   REDUCED MOTION
+========================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .mobile-menu:not([hidden]) {
+        animation: none;
+    }
+
+    .menu-toggle span {
+        transition: none;
+    }
+
+}
+
+/* ==========================================
+   PREMIUM FLOATING HEADER HOVER EFFECT
+========================================== */
+
+/* ALWAYS VISIBLE SHADOW */
+
+.brand-card,
+.navigation-card,
+.contact-card,
+.mobile-actions,
+.mobile-menu:not([hidden]) {
+
+    box-shadow:
+        0 6px 18px rgba(0, 0, 0, 0.07),
+        0 2px 5px rgba(0, 0, 0, 0.04);
+
+    transition:
+        transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1),
+        box-shadow 0.35s ease;
+
+}
+
+
+/* MOUSE HOVER EFFECT */
+
+@media (hover: hover) and (pointer: fine) {
+
+    /* LOGO CONTAINER */
+
+    .brand-card:hover {
+
+        transform: translateY(-5px) scale(1.035);
+
+        box-shadow:
+            0 15px 30px rgba(0, 0, 0, 0.13),
+            0 5px 10px rgba(0, 0, 0, 0.06);
+
+    }
+
+
+    /* NAVIGATION CONTAINER */
+
+    .navigation-card:hover {
+
+        transform: translateY(-5px) scale(1.008);
+
+        box-shadow:
+            0 15px 32px rgba(0, 0, 0, 0.12),
+            0 5px 10px rgba(0, 0, 0, 0.05);
+
+    }
+
+
+    /* CONTACT CONTAINER */
+
+    .contact-card:hover {
+
+        transform: translateY(-5px) scale(1.015);
+
+        box-shadow:
+            0 15px 30px rgba(0, 0, 0, 0.13),
+            0 5px 10px rgba(0, 0, 0, 0.06);
+
+    }
+
+
+    /* GET STARTED BUTTON */
+
+    .get-started:hover {
+
+        transform: translateY(-3px) scale(1.035);
+
+        box-shadow:
+            0 9px 20px rgba(253, 56, 54, 0.28);
+
+    }
+
+}
+
+
+/* MOBILE: KEEP SHADOW, NO HOVER MOVEMENT */
+
+@media (max-width: 767px) {
+
+    .brand-card,
+    .mobile-actions {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .brand-card,
+    .navigation-card,
+    .contact-card,
+    .mobile-actions,
+    .get-started {
+
+        transition: none !important;
+
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   SHREE GARUDA CONSTRUCTION
+   FINAL HERO RESPONSIVE STYLESHEET
+========================================================== */
+
+
+/* ==========================================================
+   01. DESKTOP COMPACT
+   1200px - 1440px
+========================================================== */
+
+@media (min-width: 1200px) and (max-width: 1440px) {
+
+    .sg-eh-container {
+        width: calc(100% - 60px);
+    }
+
+    .sg-eh-layout {
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1.08fr);
+
+        gap: 25px;
+    }
+
+    .sg-eh-heading {
+        font-size: clamp(49px, 5vw, 68px);
+    }
+
+    .sg-eh-proof-row {
+        margin-top: 30px;
+        gap: 12px;
+    }
+
+    .sg-eh-experience-card,
+    .sg-eh-video-card {
+        min-height: 165px;
+    }
+
+    .sg-eh-collage {
+        grid-template-columns:
+            42px
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+
+        grid-template-rows: 190px 310px;
+
+        gap: 12px;
+    }
+
+    .sg-eh-rail-icon {
+        width: 42px;
+        height: 47px;
+    }
+
+    .sg-eh-services-card {
+        padding: 19px 16px 15px;
+    }
+
+    .sg-eh-services-title {
+        font-size: 25px;
+    }
+
+}
+
+
+/* ==========================================================
+   02. TABLET
+   768px - 1199px
+
+   LEFT CONTENT | RIGHT COLLAGE
+========================================================== */
+
+@media (min-width: 768px) and (max-width: 1199px) {
+
+    .sg-editorial-hero {
+        width: 100%;
+
+        height: auto;
+
+        min-height: 0;
+
+        padding: 125px 0 40px;
+    }
+
+    .sg-eh-container {
+        width: calc(100% - 42px);
+
+        margin: 0 auto;
+    }
+
+
+    /* MAIN TWO-COLUMN LAYOUT */
+
+    .sg-eh-layout {
+        display: grid;
+
+        grid-template-columns:
+            minmax(0, .92fr)
+            minmax(0, 1.08fr);
+
+        align-items: start;
+
+        gap: 18px;
+    }
+
+
+    /* LEFT CONTENT */
+
+    .sg-eh-left {
+        min-width: 0;
+    }
+
+    .sg-eh-brand-label {
+        min-height: 38px;
+
+        margin-bottom: 17px;
+
+        padding: 0 12px;
+
+        gap: 8px;
+
+        font-size: 10px;
+    }
+
+    .sg-eh-brand-icon {
+        width: 22px;
+        height: 22px;
+    }
+
+    .sg-eh-heading {
+        font-size: clamp(38px, 5vw, 57px);
+
+        line-height: 1.06;
+    }
+
+    .sg-eh-partner {
+        padding: 0 8px 1px 12px;
+    }
+
+    .sg-eh-hardhat {
+        width: 34px;
+        height: 34px;
+
+        margin-left: 7px;
+    }
+
+    .sg-eh-hardhat svg {
+        width: 21px;
+        height: 21px;
+    }
+
+    .sg-eh-description {
+        margin-top: 16px;
+
+        font-size: 14px;
+
+        line-height: 1.6;
+    }
+
+
+    /* CTA */
+
+    .sg-eh-cta {
+        margin-top: 20px;
+    }
+
+    .sg-eh-consult-btn {
+        min-height: 50px;
+
+        padding: 0 18px;
+
+        font-size: 12px;
+    }
+
+
+    /* EXPERIENCE CARDS */
+
+    .sg-eh-proof-row {
+        margin-top: 27px;
+
+        grid-template-columns:
+            minmax(0, 1.2fr)
+            minmax(100px, .75fr);
+
+        gap: 10px;
+    }
+
+    .sg-eh-experience-card,
+    .sg-eh-video-card {
+        min-height: 145px;
+
+        border-radius: 17px;
+    }
+
+    .sg-eh-experience-copy {
+        width: 67%;
+
+        padding: 12px;
+    }
+
+    .sg-eh-experience-copy h3 {
+        font-size: 14px;
+    }
+
+
+    /* RIGHT COLLAGE */
+
+    .sg-eh-collage {
+        min-width: 0;
+
+        display: grid;
+
+        grid-template-columns:
+            32px
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+
+        grid-template-rows:
+            clamp(145px, 18vw, 205px)
+            clamp(260px, 29vw, 330px);
+
+        gap: 10px;
+    }
+
+    .sg-eh-icon-rail {
+        gap: 9px;
+    }
+
+    .sg-eh-rail-icon {
+        width: 32px;
+        height: 43px;
+    }
+
+    .sg-eh-image-card {
+        border-radius: 17px;
+    }
+
+    .sg-eh-image-overlay {
+        left: 9px;
+        right: 9px;
+        bottom: 9px;
+    }
+
+    .sg-eh-image-overlay h3 {
+        font-size: 10px;
+    }
+
+    .sg-eh-circle-arrow {
+        width: 26px;
+        height: 26px;
+
+        flex-basis: 26px;
+    }
+
+
+    /* SERVICES */
+
+    .sg-eh-services-card {
+        padding: 15px 10px 12px;
+
+        border-radius: 17px;
+    }
+
+    .sg-eh-services-title {
+        font-size: clamp(18px, 2.3vw, 25px);
+    }
+
+    .sg-eh-service {
+        min-height: 34px;
+
+        gap: 7px;
+
+        font-size: 10px;
+    }
+
+    .sg-eh-service svg {
+        width: 19px;
+        height: 19px;
+
+        flex-basis: 19px;
+    }
+
+    .sg-eh-all-services {
+        min-height: 39px;
+
+        margin-top: 11px;
+
+        font-size: 9px;
+    }
+
+}
+
+
+/* ==========================================================
+   03. COMPACT TABLET
+   768px - 900px
+
+   KEEP TWO COLUMNS
+========================================================== */
+
+@media (min-width: 768px) and (max-width: 900px) {
+
+    .sg-eh-container {
+        width: calc(100% - 32px);
+    }
+
+    .sg-eh-layout {
+        grid-template-columns:
+            minmax(0, .85fr)
+            minmax(0, 1.15fr);
+
+        gap: 13px;
+    }
+
+    .sg-eh-heading {
+        font-size: 42px;
+    }
+
+    .sg-eh-proof-row {
+        grid-template-columns: 1fr;
+
+        gap: 0;
+    }
+
+    .sg-eh-video-card {
+        display: none;
+    }
+
+    .sg-eh-experience-card {
+        min-height: 135px;
+    }
+
+    .sg-eh-collage {
+        grid-template-columns:
+            26px
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+
+        grid-template-rows: 155px 280px;
+
+        gap: 8px;
+    }
+
+    .sg-eh-rail-icon {
+        width: 27px;
+        height: 39px;
+    }
+
+    .sg-eh-services-card {
+        padding: 12px 8px;
+    }
+
+    .sg-eh-services-title {
+        font-size: 19px;
+    }
+
+    .sg-eh-service {
+        min-height: 30px;
+
+        font-size: 9px;
+    }
+
+}
+
+
+/* ==========================================================
+   04. MOBILE
+   BELOW 768px
+
+   IMPORTANT ELEMENT ORDER:
+
+   1. HEADING
+   2. DESCRIPTION
+   3. CONSULTATION BUTTON
+   4. EXPERIENCE CARD
+   5. PROJECT PLANNING + RESIDENTIAL
+   6. EXPERT EXECUTION + SERVICES
+========================================================== */
+
+@media (max-width: 767px) {
+
+
+    /* ==========================================
+       HERO SECTION
+       CLEAR FIXED HEADER
+    ========================================== */
+
+    .sg-editorial-hero {
+        position: relative;
+
+        width: 100%;
+
+        height: auto;
+
+        min-height: 0;
+
+        padding: 115px 0 28px !important;
+
+        overflow: hidden;
+
+        background:
+            radial-gradient(
+                ellipse at 90% 0%,
+                rgba(252, 226, 229, .55),
+                transparent 42%
+            ),
+            linear-gradient(
+                135deg,
+                #FFFFFF 0%,
+                #FBFAFC 75%,
+                #FFF5F4 100%
+            );
+    }
+
+    .sg-eh-container {
+        width: calc(100% - 28px);
+
+        max-width: 520px;
+
+        margin: 0 auto;
+    }
+
+
+    /* ==========================================
+       CRITICAL FIX: MAIN ELEMENT ORDER
+    ========================================== */
+
+    .sg-eh-layout {
+        width: 100%;
+
+        display: flex !important;
+
+        flex-direction: column !important;
+
+        align-items: stretch;
+
+        gap: 18px;
+    }
+
+
+    /* FIRST CHILD: LEFT CONTENT */
+
+    .sg-eh-left {
+        order: 1 !important;
+
+        width: 100%;
+
+        min-width: 0;
+
+        display: block;
+
+        margin: 0;
+    }
+
+
+    /* SECOND CHILD: RIGHT COLLAGE */
+
+    .sg-eh-collage {
+        order: 2 !important;
+
+        width: 100%;
+
+        min-width: 0;
+
+        margin: 0;
+    }
+
+
+    /* LEFT CONTENT INNER */
+
+    .sg-eh-content {
+        width: 100%;
+
+        min-width: 0;
+
+        padding: 0;
+
+        display: block;
+    }
+
+
+    /* HIDE DUPLICATE BRAND LABEL */
+
+    .sg-eh-brand-label {
+        display: none !important;
+    }
+
+
+    /* ==========================================
+       05. HEADING
+    ========================================== */
+
+    .sg-eh-heading {
+        width: 100%;
+
+        max-width: 100%;
+
+        margin: 0;
+
+        font-size: clamp(34px, 8.5vw, 39px);
+
+        line-height: 1.06;
+
+        letter-spacing: -.065em;
+
+        font-weight: 800;
+    }
+
+    .sg-eh-partner {
+        display: inline-flex;
+
+        align-items: center;
+
+        vertical-align: middle;
+
+        margin: 3px 0;
+
+        padding: 1px 7px 2px 10px;
+
+        border-radius: 999px;
+    }
+
+    .sg-eh-partner em {
+        font-style: italic;
+    }
+
+    .sg-eh-hardhat {
+        width: 28px;
+
+        height: 28px;
+
+        flex: 0 0 28px;
+
+        margin-left: 5px;
+    }
+
+    .sg-eh-hardhat svg {
+        width: 18px;
+        height: 18px;
+    }
+
+    .sg-eh-heading-rest {
+        display: inline;
+    }
+
+
+    /* ==========================================
+       06. DESCRIPTION
+    ========================================== */
+
+    .sg-eh-description {
+        width: 100%;
+
+        max-width: 100%;
+
+        margin-top: 13px;
+
+        color: #39434F;
+
+        font-size: 12px;
+
+        line-height: 1.55;
+    }
+
+
+    /* ==========================================
+       07. CONSULTATION BUTTON
+    ========================================== */
+
+    .sg-eh-cta {
+        width: 100%;
+
+        margin-top: 19px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: stretch;
+    }
+
+    .sg-eh-consult-btn {
+        width: 100%;
+
+        min-height: 45px;
+
+        padding: 0 16px;
+
+        display: inline-flex;
+
+        align-items: center;
+
+        justify-content: center;
+
+        gap: 9px;
+
+        border-radius: 999px;
+
+        font-size: 11px;
+
+        white-space: nowrap;
+    }
+
+    .sg-eh-consult-btn svg {
+        width: 17px;
+        height: 17px;
+
+        flex: 0 0 17px;
+    }
+
+
+    /* ==========================================
+       08. EXPERIENCE CARD
+       REMAINS INSIDE LEFT CONTENT
+    ========================================== */
+
+    .sg-eh-proof-row {
+        width: 100%;
+
+        margin-top: 17px;
+
+        display: grid;
+
+        grid-template-columns: 1fr;
+
+        gap: 0;
+    }
+
+    .sg-eh-experience-card {
+        position: relative;
+
+        width: 100%;
+
+        min-width: 0;
+
+        height: 116px;
+
+        min-height: 116px;
+
+        overflow: hidden;
+
+        border-radius: 17px;
+
+        background: #F8E7E5;
+    }
+
+    .sg-eh-experience-image {
+        position: absolute;
+
+        inset: 0;
+
+        width: 100%;
+
+        height: 100%;
+
+        display: block;
+
+        object-fit: cover;
+
+        object-position: right center;
+    }
+
+    .sg-eh-experience-card::after {
+        content: "";
+
+        position: absolute;
+
+        inset: 0;
+
+        background: linear-gradient(
+            90deg,
+            rgba(255, 234, 234, .99) 0%,
+            rgba(255, 234, 234, .91) 38%,
+            rgba(255, 234, 234, .25) 68%,
+            transparent 100%
+        );
+    }
+
+    .sg-eh-experience-copy {
+        position: relative;
+
+        z-index: 2;
+
+        width: 55%;
+
+        padding: 11px 8px 9px 13px;
+    }
+
+    .sg-eh-experience-tag {
+        display: inline-flex;
+
+        padding: 5px 9px;
+
+        border-radius: 999px;
+
+        background: #FFFFFF;
+
+        color: #B51F20;
+
+        font-size: 9px;
+
+        font-weight: 800;
+    }
+
+    .sg-eh-experience-copy h3 {
+        margin-top: 8px;
+
+        color: #171A20;
+
+        font-size: 13px;
+
+        line-height: 1.2;
+
+        letter-spacing: -.04em;
+
+        font-weight: 800;
+    }
+
+
+    /* HIDE EXTRA VIDEO CARD ON MOBILE */
+
+    .sg-eh-video-card {
+        display: none !important;
+    }
+
+
+    /* ==========================================
+       09. RIGHT COLLAGE
+       APPEARS AFTER THE EXPERIENCE CARD
+    ========================================== */
+
+    .sg-eh-collage {
+        display: grid !important;
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+
+        grid-template-rows:
+            125px
+            minmax(295px, auto);
+
+        align-items: stretch;
+
+        gap: 9px;
+    }
+
+
+    /* HIDE DESKTOP ICON RAIL */
+
+    .sg-eh-icon-rail {
+        display: none !important;
+    }
+
+
+    /* ==========================================
+       FIRST ROW
+       PROJECT PLANNING + RESIDENTIAL
+    ========================================== */
+
+    .sg-eh-planning {
+        grid-column: 1 !important;
+
+        grid-row: 1 !important;
+    }
+
+    .sg-eh-residential {
+        grid-column: 2 !important;
+
+        grid-row: 1 !important;
+    }
+
+
+    /* ==========================================
+       SECOND ROW
+       EXPERT EXECUTION
+    ========================================== */
+
+    .sg-eh-execution {
+        grid-column: 1 !important;
+
+        grid-row: 2 !important;
+
+        width: 100%;
+
+        height: 100%;
+
+        min-width: 0;
+
+        min-height: 295px;
+    }
+
+
+    /* IMAGE CARD */
+
+    .sg-eh-image-card {
+        position: relative;
+
+        width: 100%;
+
+        height: 100%;
+
+        min-width: 0;
+
+        min-height: 0;
+
+        display: block;
+
+        overflow: hidden;
+
+        border-radius: 14px;
+    }
+
+    .sg-eh-image-card img {
+        position: absolute;
+
+        inset: 0;
+
+        width: 100%;
+
+        height: 100%;
+
+        display: block;
+
+        object-fit: cover;
+
+        object-position: center;
+    }
+
+    .sg-eh-image-overlay {
+        left: 8px;
+
+        right: 7px;
+
+        bottom: 8px;
+
+        gap: 5px;
+    }
+
+    .sg-eh-image-overlay h3 {
+        font-size: 10px;
+
+        line-height: 1.2;
+    }
+
+    .sg-eh-circle-arrow {
+        width: 25px;
+
+        height: 25px;
+
+        flex: 0 0 25px;
+
+        font-size: 14px;
+    }
+
+
+    /* ==========================================
+       SECOND ROW
+       CONSTRUCTION SERVICES
+    ========================================== */
+
+    .sg-eh-services-card {
+        grid-column: 2 !important;
+
+        grid-row: 2 !important;
+
+        position: relative;
+
+        width: 100%;
+
+        height: 100%;
+
+        min-width: 0;
+
+        min-height: 295px;
+
+        padding: 12px 9px 10px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        overflow: hidden;
+
+        border-radius: 14px;
+    }
+
+
+    /* SERVICES TITLE */
+
+    .sg-eh-services-title {
+        margin: 0;
+
+        display: flex;
+
+        flex-direction: column;
+
+        font-size: clamp(17px, 4.9vw, 21px);
+
+        line-height: .99;
+
+        letter-spacing: -.06em;
+
+        font-weight: 800;
+    }
+
+
+    /* ALL SIX SERVICES */
+
+    .sg-eh-service-list {
+        width: 100%;
+
+        margin-top: 8px;
+
+        padding: 0;
+
+        display: flex;
+
+        flex-direction: column;
+
+        flex: 1 1 auto;
+
+        gap: 0;
+    }
+
+    .sg-eh-service {
+        width: 100%;
+
+        min-width: 0;
+
+        min-height: 26px;
+
+        padding: 0;
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 6px;
+
+        border-bottom: 1px solid rgba(25, 32, 43, .10);
+
+        color: #303741;
+
+        font-size: 8.5px;
+
+        font-weight: 700;
+
+        white-space: nowrap;
+    }
+
+    .sg-eh-service svg {
+        width: 16px;
+
+        height: 16px;
+
+        flex: 0 0 16px;
+
+        color: var(--sg-red);
+    }
+
+
+    /* VIEW ALL SERVICES */
+
+    .sg-eh-all-services {
+        width: 100%;
+
+        min-height: 32px;
+
+        margin-top: 8px;
+
+        padding: 0 5px 0 8px;
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        gap: 4px;
+
+        flex: 0 0 auto;
+
+        font-size: 7.5px;
+    }
+
+    .sg-eh-all-arrow {
+        width: 23px;
+
+        height: 23px;
+
+        flex: 0 0 23px;
+
+        font-size: 14px;
+    }
+
+
+    /* ==========================================
+       DISABLE HIDDEN REVEAL ON MOBILE
+    ========================================== */
+
+    .sg-editorial-hero.sg-eh-animations-ready
+    .sg-eh-content:not(.is-visible),
+
+    .sg-editorial-hero.sg-eh-animations-ready
+    .sg-eh-collage:not(.is-visible) {
+        opacity: 1 !important;
+
+        transform: none !important;
+    }
+
+}
+
+
+/* ==========================================================
+   05. SMALL MOBILE
+   340px - 390px
+========================================================== */
+
+@media (min-width: 340px) and (max-width: 390px) {
+
+    .sg-editorial-hero {
+        padding-top: 105px !important;
+    }
+
+    .sg-eh-container {
+        width: calc(100% - 24px);
+    }
+
+    .sg-eh-heading {
+        font-size: clamp(32px, 8.6vw, 36px);
+    }
+
+    .sg-eh-description {
+        font-size: 11.5px;
+    }
+
+    .sg-eh-experience-card {
+        height: 108px;
+
+        min-height: 108px;
+    }
+
+    .sg-eh-collage {
+        grid-template-rows:
+            115px
+            minmax(275px, auto);
+
+        gap: 8px;
+    }
+
+    .sg-eh-execution,
+    .sg-eh-services-card {
+        min-height: 275px;
+    }
+
+    .sg-eh-services-card {
+        padding: 10px 8px;
+    }
+
+    .sg-eh-services-title {
+        font-size: 18px;
+    }
+
+    .sg-eh-service {
+        min-height: 24px;
+
+        font-size: 8px;
+    }
+
+    .sg-eh-service svg {
+        width: 15px;
+
+        height: 15px;
+
+        flex-basis: 15px;
+    }
+
+}
+
+
+/* ==========================================================
+   06. EXTRA SMALL MOBILE
+   BELOW 340px
+========================================================== */
+
+@media (max-width: 339px) {
+
+    .sg-editorial-hero {
+        padding-top: 100px !important;
+    }
+
+    .sg-eh-container {
+        width: calc(100% - 20px);
+    }
+
+    .sg-eh-heading {
+        font-size: 30px;
+    }
+
+    .sg-eh-description {
+        font-size: 11px;
+    }
+
+    .sg-eh-experience-card {
+        height: 103px;
+
+        min-height: 103px;
+    }
+
+    .sg-eh-collage {
+        grid-template-rows:
+            105px
+            minmax(260px, auto);
+
+        gap: 7px;
+    }
+
+    .sg-eh-execution,
+    .sg-eh-services-card {
+        min-height: 260px;
+    }
+
+    .sg-eh-services-card {
+        padding: 9px 7px;
+    }
+
+    .sg-eh-services-title {
+        font-size: 16px;
+    }
+
+    .sg-eh-service {
+        min-height: 22px;
+
+        font-size: 7.5px;
+
+        gap: 4px;
+    }
+
+    .sg-eh-service svg {
+        width: 14px;
+
+        height: 14px;
+
+        flex-basis: 14px;
+    }
+
+    .sg-eh-all-services {
+        min-height: 29px;
+
+        font-size: 7px;
+    }
+
+}
+
+
+/* ==========================================================
+   07. REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sg-editorial-hero *,
+    .sg-editorial-hero *::before,
+    .sg-editorial-hero *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==============================================
+   RESPONSIVE - TABLET
+============================================== */
+
+@media (max-width: 1100px) {
+
+    .gh-highlights {
+        min-height: auto;
+
+        padding: 65px 0 145px;
+    }
+
+    .gh-container {
+        width: calc(100% - 50px);
+    }
+
+    .gh-heading {
+        margin-bottom: 35px;
+    }
+
+    .gh-cards {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 20px;
+    }
+
+    .gh-card {
+        min-height: 290px;
+
+        padding: 24px 16px 32px;
+
+        border-radius: 24px;
+    }
+
+    .gh-icon-box {
+        width: 90px;
+        height: 90px;
+
+        margin-bottom: 17px;
+
+        border-radius: 25px;
+    }
+
+    .gh-icon-box svg {
+        width: 56px;
+        height: 56px;
+    }
+
+    .gh-number {
+        font-size: 42px;
+    }
+
+    .gh-card-label {
+        font-size: 17px;
+    }
+
+}
+
+
+/* ==============================================
+   RESPONSIVE - MOBILE
+============================================== */
+
+@media (max-width: 767px) {
+
+    .gh-highlights {
+        min-height: auto;
+
+        padding: 52px 0 85px;
+
+        background-size: auto 100%;
+
+        background-position: left bottom;
+    }
+
+    .gh-container {
+        width: calc(100% - 28px);
+    }
+
+
+    /* SECTION HEADING */
+
+    .gh-heading {
+        margin-bottom: 28px;
+    }
+
+    .gh-eyebrow {
+        min-height: 34px;
+
+        margin-bottom: 13px;
+
+        padding: 0 17px;
+
+        font-size: 11px;
+    }
+
+    .gh-heading h2 {
+        font-size: clamp(25px, 7vw, 34px);
+
+        line-height: 1.17;
+
+        letter-spacing: -.045em;
+    }
+
+    .gh-heading p {
+        margin-top: 11px;
+
+        font-size: 12px;
+
+        line-height: 1.55;
+    }
+
+
+    /* TWO-COLUMN MOBILE GRID */
+
+    .gh-cards {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 12px;
+    }
+
+
+    /* CARDS */
+
+    .gh-card {
+        min-height: 215px;
+
+        padding: 18px 8px 27px;
+
+        border-radius: 19px;
+    }
+
+    .gh-card::after {
+        height: 4px;
+
+        border-radius: 0 0 19px 19px;
+    }
+
+
+    /* ICONS */
+
+    .gh-icon-box {
+        width: 65px;
+        height: 65px;
+
+        margin-bottom: 14px;
+
+        border-radius: 20px;
+    }
+
+    .gh-icon-box svg {
+        width: 42px;
+        height: 42px;
+    }
+
+
+    /* NUMBER */
+
+    .gh-number {
+        min-height: 39px;
+
+        font-size: clamp(27px, 7vw, 34px);
+
+        letter-spacing: -.045em;
+    }
+
+
+    /* LABEL */
+
+    .gh-card-label {
+        margin-top: 7px;
+
+        font-size: 12px;
+
+        line-height: 1.38;
+    }
+
+}
+
+
+/* ==============================================
+   SMALL MOBILE
+============================================== */
+
+@media (max-width: 380px) {
+
+    .gh-container {
+        width: calc(100% - 22px);
+    }
+
+    .gh-heading h2 {
+        font-size: 26px;
+    }
+
+    .gh-card {
+        min-height: 198px;
+
+        padding: 15px 6px 23px;
+    }
+
+    .gh-icon-box {
+        width: 58px;
+        height: 58px;
+
+        margin-bottom: 12px;
+    }
+
+    .gh-icon-box svg {
+        width: 37px;
+        height: 37px;
+    }
+
+    .gh-number {
+        font-size: 28px;
+    }
+
+    .gh-card-label {
+        font-size: 11px;
+    }
+
+}
+
+
+/* ==============================================
+   ACCESSIBILITY
+============================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .gh-card,
+    .gh-icon-box,
+    .gh-reveal {
+        transition: none !important;
+    }
+
+    .gh-highlights.gh-js-enabled
+    .gh-reveal:not(.is-visible) {
+        opacity: 1;
+        transform: none;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   SHREE GARUDA CONSTRUCTION
+   INTRODUCTION - FINAL RESPONSIVE CSS
+========================================================== */
+
+
+/* ==========================================================
+   TABLET
+   768px - 1100px
+========================================================== */
+
+@media (min-width: 768px) and (max-width: 1100px) {
+
+    .sgi-introduction {
+        position: relative;
+        isolation: isolate;
+
+        width: 100%;
+        height: auto;
+        min-height: 0;
+        aspect-ratio: auto;
+
+        padding: 55px 0 40px;
+
+        overflow: hidden;
+    }
+
+
+    /* BACKGROUND ACROSS COMPLETE SECTION */
+
+    .sgi-intro-art {
+        position: absolute;
+
+        inset: 0;
+
+        width: 100%;
+        height: 100%;
+
+        background-size: auto 100%;
+        background-position: 66% center;
+        background-repeat: no-repeat;
+
+        z-index: 0;
+    }
+
+
+    /* WHITE OVERLAY */
+
+    .sgi-intro-art::after {
+        content: "";
+
+        position: absolute;
+        inset: 0;
+
+        background: linear-gradient(
+            180deg,
+            rgba(255,255,255,.88) 0%,
+            rgba(255,255,255,.82) 55%,
+            rgba(255,255,255,.68) 100%
+        );
+
+        pointer-events: none;
+    }
+
+
+    /* CONTAINER */
+
+    .sgi-intro-inner {
+        position: relative;
+
+        inset: auto;
+
+        width: calc(100% - 55px);
+        max-width: 900px;
+
+        margin: 0 auto;
+        padding: 0;
+
+        display: flex;
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 28px;
+
+        z-index: 2;
+    }
+
+
+    /* CONTENT */
+
+    .sgi-intro-copy {
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        width: 100%;
+        max-width: 760px;
+    }
+
+
+    /* EYEBROW */
+
+    .sgi-eyebrow {
+        margin-bottom: 19px;
+
+        font-size: 13px;
+
+        gap: 10px;
+    }
+
+
+    /* HEADING */
+
+    .sgi-heading {
+        font-size: clamp(38px, 5vw, 53px);
+
+        line-height: 1.1;
+    }
+
+
+    /* DESCRIPTION */
+
+    .sgi-description {
+        max-width: 700px;
+
+        margin-top: 16px;
+
+        font-size: 14px;
+
+        line-height: 1.7;
+    }
+
+
+    /* FEATURES */
+
+    .sgi-feature-grid {
+        max-width: 680px;
+
+        margin-top: 29px;
+
+        grid-template-columns:
+            repeat(4, minmax(0, 1fr));
+    }
+
+    .sgi-feature-icon {
+        width: 42px;
+        height: 42px;
+    }
+
+    .sgi-feature h3 {
+        font-size: 10px;
+    }
+
+
+    /* CTA */
+
+    .sgi-cta {
+        min-width: 260px;
+
+        min-height: 50px;
+
+        margin-top: 30px;
+
+        padding-left: 17px;
+
+        font-size: 12px;
+    }
+
+    .sgi-cta-circle {
+        width: 35px;
+        height: 35px;
+
+        flex-basis: 35px;
+    }
+
+
+    /* SIX SERVICES */
+
+    .sgi-service-rail {
+        position: relative;
+
+        top: auto;
+        right: auto;
+
+        width: 100%;
+        max-width: 760px;
+        min-width: 0;
+
+        margin: 0;
+        padding: 17px;
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 0 12px;
+
+        border: 1px solid rgba(23,26,32,.10);
+
+        border-radius: 16px;
+
+        background: rgba(255,255,255,.90);
+
+        backdrop-filter: blur(8px);
+        -webkit-backdrop-filter: blur(8px);
+
+        box-shadow: 0 9px 25px rgba(23,26,32,.08);
+    }
+
+    .sgi-service-heading {
+        grid-column: 1 / -1;
+
+        margin-bottom: 10px;
+    }
+
+    .sgi-service-item {
+        min-width: 0;
+
+        min-height: 55px;
+
+        padding: 7px 3px;
+
+        gap: 8px;
+    }
+
+    .sgi-service-icon {
+        width: 29px;
+        height: 29px;
+
+        flex-basis: 29px;
+    }
+
+    .sgi-service-label {
+        font-size: 10px;
+    }
+
+    .sgi-service-arrow {
+        display: none;
+    }
+
+}
+
+
+/* ==========================================================
+   COMPACT TABLET
+   768px - 900px
+========================================================== */
+
+@media (min-width: 768px) and (max-width: 900px) {
+
+    .sgi-introduction {
+        padding-top: 45px;
+    }
+
+    .sgi-intro-inner {
+        width: calc(100% - 40px);
+    }
+
+    .sgi-intro-art {
+        background-position: 68% center;
+    }
+
+    .sgi-heading {
+        font-size: 39px;
+    }
+
+    .sgi-description {
+        font-size: 13px;
+    }
+
+    .sgi-feature-grid {
+        margin-top: 24px;
+    }
+
+    .sgi-feature-icon {
+        width: 37px;
+        height: 37px;
+    }
+
+    .sgi-feature h3 {
+        font-size: 9px;
+    }
+
+    .sgi-service-rail {
+        padding: 13px;
+        gap: 0 8px;
+    }
+
+    .sgi-service-icon {
+        width: 25px;
+        height: 25px;
+
+        flex-basis: 25px;
+    }
+
+    .sgi-service-label {
+        font-size: 9px;
+    }
+
+}
+
+
+/* ==========================================================
+   MOBILE
+   BELOW 768px
+========================================================== */
+
+@media (max-width: 767px) {
+
+    /* MAIN SECTION */
+
+    .sgi-introduction {
+        position: relative;
+        isolation: isolate;
+
+        width: 100%;
+
+        height: auto;
+        min-height: 0;
+        aspect-ratio: auto;
+
+        margin: 0;
+
+        padding: 38px 0 28px;
+
+        overflow: hidden;
+
+        background: #FFFFFF;
+    }
+
+
+    /* COMPLETE SECTION BACKGROUND */
+
+    .sgi-intro-art {
+        position: absolute;
+
+        inset: 0;
+
+        width: 100%;
+        height: 100%;
+
+        background-size: auto 100%;
+
+        background-position: 68% center;
+
+        background-repeat: no-repeat;
+
+        z-index: 0;
+
+        pointer-events: none;
+    }
+
+
+    /* LIGHT WHITE OVERLAY */
+
+    .sgi-intro-art::after {
+        content: "";
+
+        position: absolute;
+
+        inset: 0;
+
+        background: linear-gradient(
+            180deg,
+            rgba(255,255,255,.93) 0%,
+            rgba(255,255,255,.87) 36%,
+            rgba(255,255,255,.79) 72%,
+            rgba(255,255,255,.66) 100%
+        );
+
+        z-index: 1;
+
+        pointer-events: none;
+    }
+
+
+    /* CONTENT CONTAINER */
+
+    .sgi-intro-inner {
+        position: relative;
+
+        inset: auto;
+
+        width: calc(100% - 30px);
+
+        max-width: 550px;
+
+        margin: 0 auto;
+
+        padding: 0;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 23px;
+
+        z-index: 2;
+    }
+
+
+    /* LEFT CONTENT */
+
+    .sgi-intro-copy {
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        width: 100%;
+
+        max-width: 100%;
+
+        min-width: 0;
+
+        padding: 0;
+    }
+
+
+    /* EYEBROW */
+
+    .sgi-eyebrow {
+        margin-bottom: 15px;
+
+        gap: 9px;
+
+        font-size: 12px;
+    }
+
+    .sgi-eyebrow span {
+        width: 25px;
+        height: 2px;
+    }
+
+
+    /* HEADING */
+
+    .sgi-heading {
+        width: 100%;
+
+        max-width: 100%;
+
+        margin: 0;
+
+        font-size: clamp(31px, 7.8vw, 43px);
+
+        line-height: 1.12;
+
+        letter-spacing: -.055em;
+
+        font-weight: 800;
+    }
+
+    .sgi-heading > span {
+        display: block;
+
+        margin-top: 3px;
+    }
+
+
+    /* DESCRIPTION */
+
+    .sgi-description {
+        width: 100%;
+
+        max-width: 100%;
+
+        margin-top: 14px;
+
+        font-size: 13px;
+
+        line-height: 1.7;
+
+        font-weight: 500;
+    }
+
+
+    /* FOUR FEATURES - 2 X 2 */
+
+    .sgi-feature-grid {
+        width: 100%;
+
+        max-width: 100%;
+
+        margin-top: 25px;
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        align-items: stretch;
+
+        row-gap: 14px;
+    }
+
+    .sgi-feature {
+        min-width: 0;
+
+        min-height: 86px;
+
+        padding: 9px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        justify-content: center;
+
+        text-align: center;
+    }
+
+    .sgi-feature:first-child {
+        padding-left: 9px;
+    }
+
+    .sgi-feature + .sgi-feature {
+        border-left: 0;
+    }
+
+    .sgi-feature:nth-child(even) {
+        border-left: 1px solid rgba(23,26,32,.17);
+    }
+
+    .sgi-feature:nth-child(n+3) {
+        border-top: 1px solid rgba(23,26,32,.17);
+
+        padding-top: 15px;
+    }
+
+    .sgi-feature-icon {
+        width: 37px;
+
+        height: 37px;
+
+        margin-bottom: 7px;
+    }
+
+    .sgi-feature h3 {
+        margin: 0;
+
+        font-size: 10px;
+
+        line-height: 1.4;
+
+        font-weight: 800;
+    }
+
+
+    /* KNOW MORE CTA */
+
+    .sgi-cta {
+        width: fit-content;
+
+        min-width: 245px;
+
+        max-width: 100%;
+
+        min-height: 47px;
+
+        margin-top: 24px;
+
+        padding: 0 9px 0 16px;
+
+        display: inline-flex;
+
+        align-items: center;
+
+        justify-content: space-between;
+
+        gap: 14px;
+
+        font-size: 12px;
+    }
+
+    .sgi-cta-circle {
+        width: 33px;
+
+        height: 33px;
+
+        flex: 0 0 33px;
+    }
+
+    .sgi-cta-circle svg {
+        width: 18px;
+
+        height: 18px;
+    }
+
+
+    /* SIX SERVICES - MOBILE CARD */
+
+    .sgi-service-rail {
+        position: relative;
+
+        top: auto;
+        right: auto;
+
+        width: 100%;
+
+        min-width: 0;
+        max-width: 100%;
+
+        margin: 0;
+
+        padding: 13px 14px;
+
+        display: flex;
+
+        flex-direction: column;
+
+        gap: 0;
+
+        border: 1px solid rgba(23,26,32,.10);
+
+        border-radius: 16px;
+
+        background: rgba(255,255,255,.89);
+
+        box-shadow:
+            0 8px 22px rgba(23,26,32,.07);
+
+        backdrop-filter: blur(9px);
+        -webkit-backdrop-filter: blur(9px);
+
+        z-index: 2;
+    }
+
+
+    /* SERVICE HEADING */
+
+    .sgi-service-heading {
+        margin: 0;
+
+        padding: 2px 4px 10px;
+
+        font-size: 10px;
+
+        border-bottom: 1px solid rgba(23,26,32,.10);
+    }
+
+
+    /* SERVICE ROW */
+
+    .sgi-service-item {
+        width: 100%;
+
+        min-width: 0;
+
+        min-height: 53px;
+
+        padding: 6px 3px;
+
+        display: flex;
+
+        align-items: center;
+
+        gap: 11px;
+
+        border-bottom: 1px solid rgba(23,26,32,.10);
+    }
+
+    .sgi-service-item:last-child {
+        border-bottom: 0;
+    }
+
+
+    /* SERVICE ICON */
+
+    .sgi-service-icon {
+        width: 32px;
+
+        height: 32px;
+
+        flex: 0 0 32px;
+
+        color: var(--sgi-red);
+    }
+
+    .sgi-service-icon svg {
+        width: 100%;
+
+        height: 100%;
+    }
+
+
+    /* SERVICE TEXT */
+
+    .sgi-service-label {
+        flex: 1;
+
+        min-width: 0;
+
+        font-size: 11px;
+
+        line-height: 1.35;
+
+        font-weight: 750;
+    }
+
+
+    /* SERVICE ARROW */
+
+    .sgi-service-arrow {
+        display: none;
+    }
+
+
+    /* PREVENT HIDDEN CONTENT */
+
+    .sgi-introduction.sgi-has-js
+    [data-sgi-reveal]:not(.is-visible) {
+        opacity: 1;
+
+        transform: none;
+    }
+
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+   340px - 390px
+========================================================== */
+
+@media (min-width: 340px) and (max-width: 390px) {
+
+    .sgi-introduction {
+        padding-top: 34px;
+    }
+
+    .sgi-intro-inner {
+        width: calc(100% - 24px);
+
+        gap: 20px;
+    }
+
+    .sgi-intro-art {
+        background-position: 68% center;
+    }
+
+    .sgi-heading {
+        font-size: 31px;
+    }
+
+    .sgi-description {
+        font-size: 12px;
+    }
+
+    .sgi-feature {
+        min-height: 80px;
+
+        padding: 7px;
+    }
+
+    .sgi-feature-icon {
+        width: 33px;
+
+        height: 33px;
+    }
+
+    .sgi-feature h3 {
+        font-size: 9px;
+    }
+
+    .sgi-service-rail {
+        padding: 10px 11px;
+    }
+
+    .sgi-service-item {
+        min-height: 49px;
+
+        gap: 9px;
+    }
+
+    .sgi-service-icon {
+        width: 29px;
+
+        height: 29px;
+
+        flex-basis: 29px;
+    }
+
+    .sgi-service-label {
+        font-size: 10px;
+    }
+
+}
+
+
+/* ==========================================================
+   EXTRA SMALL MOBILE
+   BELOW 340px
+========================================================== */
+
+@media (max-width: 339px) {
+
+    .sgi-intro-inner {
+        width: calc(100% - 20px);
+
+        gap: 18px;
+    }
+
+    .sgi-heading {
+        font-size: 28px;
+    }
+
+    .sgi-description {
+        font-size: 11px;
+    }
+
+    .sgi-feature h3 {
+        font-size: 8px;
+    }
+
+    .sgi-service-item {
+        min-height: 46px;
+
+        gap: 7px;
+    }
+
+    .sgi-service-icon {
+        width: 25px;
+
+        height: 25px;
+
+        flex-basis: 25px;
+    }
+
+    .sgi-service-label {
+        font-size: 9px;
+    }
+
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sgi-introduction *,
+    .sgi-introduction *::before,
+    .sgi-introduction *::after {
+        transition: none !important;
+
+        animation: none !important;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================================
+   SHREE GARUDA CONSTRUCTION
+   FEATURED SERVICES RESPONSIVE CSS
+===================================================== */
+
+
+/* =====================================================
+   LARGE TABLET / SMALL DESKTOP
+   1101px - 1350px
+===================================================== */
+
+@media (min-width:1101px) and (max-width:1350px) {
+
+    .gs-services-container {
+
+        width: calc(100% - 7%);
+
+    }
+
+    .gs-service-body {
+
+        grid-template-columns:
+            52px minmax(0,1fr) auto;
+
+        gap: 10px;
+
+        padding: 15px 12px;
+
+    }
+
+    .gs-service-icon {
+
+        width: 48px;
+
+        height: 56px;
+
+        padding-right: 9px;
+
+    }
+
+    .gs-service-icon svg {
+
+        width: 39px;
+
+        height: 39px;
+
+    }
+
+    .gs-service-cta {
+
+        min-height: 35px;
+
+        padding: 0 10px;
+
+        font-size: 11px;
+
+    }
+
+}
+
+
+/* =====================================================
+   TABLET
+   700px - 1100px
+===================================================== */
+
+@media (min-width:700px) and (max-width:1100px) {
+
+    .gs-featured-services {
+
+        padding: 62px 0 78px;
+
+        background-position: center;
+
+        background-size: cover;
+
+    }
+
+    .gs-services-container {
+
+        width: calc(100% - 54px);
+
+    }
+
+    .gs-services-heading {
+
+        margin-bottom: 36px;
+
+    }
+
+    .gs-services-heading h2 {
+
+        font-size: clamp(30px,4vw,43px);
+
+    }
+
+    .gs-services-heading p {
+
+        max-width: 700px;
+
+        font-size: 15px;
+
+    }
+
+    /* TWO COLUMN GRID */
+
+    .gs-services-grid {
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap: 20px;
+
+    }
+
+    .gs-service-card {
+
+        border-radius: 21px;
+
+    }
+
+    .gs-service-image {
+
+        height: clamp(150px,21vw,205px);
+
+    }
+
+    .gs-service-body {
+
+        min-height: 126px;
+
+        grid-template-columns:
+            55px minmax(0,1fr);
+
+        gap: 12px;
+
+        padding: 15px;
+
+    }
+
+    .gs-service-icon {
+
+        width: 51px;
+
+        height: 58px;
+
+        padding-right: 10px;
+
+    }
+
+    .gs-service-icon svg {
+
+        width: 41px;
+
+        height: 41px;
+
+    }
+
+    .gs-service-copy h3 {
+
+        font-size: 17px;
+
+    }
+
+    .gs-service-copy p {
+
+        font-size: 12px;
+
+    }
+
+    .gs-service-cta {
+
+        grid-column: 2;
+
+        justify-self: start;
+
+        min-height: 35px;
+
+        margin-top: 3px;
+
+        padding: 0 12px;
+
+        font-size: 11px;
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+   BELOW 700px
+===================================================== */
+
+@media (max-width:699px) {
+
+    .gs-featured-services {
+
+        padding: 48px 0 64px;
+
+        background-position: center;
+
+        background-size: auto 100%;
+
+    }
+
+    .gs-services-container {
+
+        width: calc(100% - 30px);
+
+        max-width: 540px;
+
+    }
+
+    /* HEADING */
+
+    .gs-services-heading {
+
+        margin-bottom: 27px;
+
+    }
+
+    .gs-services-eyebrow {
+
+        gap: 10px;
+
+        margin-bottom: 11px;
+
+        font-size: 11px;
+
+        letter-spacing: .09em;
+
+    }
+
+    .gs-eyebrow-line {
+
+        width: 24px;
+
+    }
+
+    .gs-services-heading h2 {
+
+        font-size: clamp(26px,7.3vw,36px);
+
+        line-height: 1.13;
+
+        letter-spacing: -.04em;
+
+    }
+
+    .gs-services-heading p {
+
+        margin-top: 11px;
+
+        font-size: 12px;
+
+        line-height: 1.6;
+
+    }
+
+    /* ONE CARD PER ROW */
+
+    .gs-services-grid {
+
+        grid-template-columns: minmax(0,1fr);
+
+        gap: 17px;
+
+    }
+
+    .gs-service-card {
+
+        border-radius: 19px;
+
+        box-shadow:
+            0 9px 24px rgba(24,32,44,.09);
+
+    }
+
+    .gs-service-image {
+
+        height: clamp(150px,46vw,215px);
+
+    }
+
+    .gs-service-body {
+
+        min-height: 0;
+
+        grid-template-columns:
+            48px minmax(0,1fr);
+
+        align-items: center;
+
+        gap: 11px;
+
+        padding: 14px 13px 15px;
+
+    }
+
+    .gs-service-icon {
+
+        width: 45px;
+
+        height: 51px;
+
+        padding-right: 8px;
+
+    }
+
+    .gs-service-icon svg {
+
+        width: 37px;
+
+        height: 37px;
+
+    }
+
+    .gs-service-copy h3 {
+
+        margin-bottom: 5px;
+
+        font-size: 16px;
+
+    }
+
+    .gs-service-copy p {
+
+        font-size: 11px;
+
+        line-height: 1.5;
+
+    }
+
+    .gs-service-cta {
+
+        grid-column: 2;
+
+        justify-self: start;
+
+        min-height: 34px;
+
+        margin-top: 2px;
+
+        padding: 0 12px;
+
+        gap: 7px;
+
+        font-size: 10px;
+
+    }
+
+    .gs-service-cta span {
+
+        font-size: 16px;
+
+    }
+
+    .gs-service-card:hover {
+
+        transform: none;
+
+    }
+
+}
+
+
+/* =====================================================
+   VERY SMALL PHONES
+   360px AND BELOW
+===================================================== */
+
+@media (max-width:360px) {
+
+    .gs-services-container {
+
+        width: calc(100% - 22px);
+
+    }
+
+    .gs-services-heading h2 {
+
+        font-size: 25px;
+
+    }
+
+    .gs-service-image {
+
+        height: 145px;
+
+    }
+
+    .gs-service-body {
+
+        grid-template-columns:
+            42px minmax(0,1fr);
+
+        gap: 9px;
+
+        padding: 12px 10px;
+
+    }
+
+    .gs-service-icon {
+
+        width: 40px;
+
+        height: 46px;
+
+        padding-right: 7px;
+
+    }
+
+    .gs-service-icon svg {
+
+        width: 33px;
+
+        height: 33px;
+
+    }
+
+    .gs-service-copy h3 {
+
+        font-size: 14px;
+
+    }
+
+    .gs-service-copy p {
+
+        font-size: 10px;
+
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =====================================================
+   SHREE GARUDA CONSTRUCTION
+   PROJECT PORTFOLIO RESPONSIVE CSS
+===================================================== */
+
+
+/* =====================================================
+   LAPTOP
+   1101px - 1350px
+===================================================== */
+
+@media (min-width:1101px) and (max-width:1350px) {
+
+    .sgp-container {
+
+        width: calc(100% - 7%);
+
+    }
+
+    .sgp-project-grid {
+
+        gap: 19px;
+
+    }
+
+    .sgp-project-content {
+
+        padding: 16px;
+
+    }
+
+}
+
+
+/* =====================================================
+   TABLET
+   700px - 1100px
+===================================================== */
+
+@media (min-width:700px) and (max-width:1100px) {
+
+    .sgp-projects {
+
+        padding: 65px 0 75px;
+
+    }
+
+    .sgp-container {
+
+        width: calc(100% - 50px);
+
+    }
+
+
+    /* HEADING */
+
+    .sgp-heading h2 {
+
+        font-size: clamp(34px,4.5vw,46px);
+
+    }
+
+    .sgp-heading p {
+
+        max-width: 680px;
+
+        font-size: 14px;
+
+    }
+
+
+    /* STATUS TABS */
+
+    .sgp-status-tabs {
+
+        grid-template-columns:
+            repeat(4,minmax(0,1fr));
+
+        gap: 4px;
+
+    }
+
+    .sgp-status-btn {
+
+        min-height: 45px;
+
+        padding: 8px;
+
+        font-size: 11px;
+
+        gap: 6px;
+
+    }
+
+
+    /* CATEGORY FILTERS */
+
+    .sgp-category-filters {
+
+        gap: 8px;
+
+        margin-bottom: 23px;
+
+    }
+
+    .sgp-category-btn {
+
+        min-height: 36px;
+
+        padding: 7px 12px;
+
+        font-size: 10px;
+
+    }
+
+
+    /* TWO CARD GRID */
+
+    .sgp-project-grid {
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap: 20px;
+
+    }
+
+
+    /* PROJECT IMAGE */
+
+    .sgp-project-image {
+
+        aspect-ratio: 16 / 9;
+
+    }
+
+
+    /* CARD CONTENT */
+
+    .sgp-project-content {
+
+        padding: 16px;
+
+    }
+
+    .sgp-project-content h3 {
+
+        font-size: 18px;
+
+    }
+
+    .sgp-project-description {
+
+        font-size: 12px;
+
+    }
+
+}
+
+
+/* =====================================================
+   MOBILE
+   BELOW 700px
+===================================================== */
+
+@media (max-width:699px) {
+
+    /* SECTION */
+
+    .sgp-projects {
+
+        width: 100%;
+
+        padding: 48px 0 60px;
+
+        overflow: hidden;
+
+    }
+
+
+    .sgp-container {
+
+        width: calc(100% - 30px);
+
+        max-width: 540px;
+
+        margin: 0 auto;
+
+    }
+
+
+    /* HEADING */
+
+    .sgp-heading {
+
+        margin-bottom: 23px;
+
+    }
+
+    .sgp-eyebrow {
+
+        margin-bottom: 10px;
+
+        font-size: 11px;
+
+        gap: 9px;
+
+    }
+
+    .sgp-eyebrow span {
+
+        width: 25px;
+
+    }
+
+    .sgp-heading h2 {
+
+        font-size: clamp(30px,8vw,41px);
+
+        line-height: 1.12;
+
+    }
+
+    .sgp-heading p {
+
+        margin-top: 11px;
+
+        font-size: 12px;
+
+        line-height: 1.6;
+
+    }
+
+
+    /* ======================================
+       STATUS TABS
+       HORIZONTAL SCROLL
+    ====================================== */
+
+    .sgp-status-tabs {
+
+        display: flex;
+
+        align-items: center;
+
+        justify-content: flex-start;
+
+        gap: 6px;
+
+        width: 100%;
+
+        padding: 5px;
+
+        margin-bottom: 17px;
+
+        overflow-x: auto;
+
+        overflow-y: hidden;
+
+        border-radius: 11px;
+
+        scrollbar-width: none;
+
+        -webkit-overflow-scrolling: touch;
+
+    }
+
+    .sgp-status-tabs::-webkit-scrollbar {
+
+        display: none;
+
+    }
+
+    .sgp-status-btn {
+
+        flex: 0 0 auto;
+
+        min-height: 39px;
+
+        padding: 8px 13px;
+
+        font-size: 10px;
+
+        border-radius: 8px;
+
+        white-space: nowrap;
+
+    }
+
+    .sgp-status-btn span {
+
+        font-size: 15px;
+
+    }
+
+
+    /* ======================================
+       CATEGORY FILTERS
+       HORIZONTAL SCROLL
+    ====================================== */
+
+    .sgp-category-filters {
+
+        display: flex;
+
+        flex-wrap: nowrap;
+
+        align-items: center;
+
+        gap: 8px;
+
+        width: 100%;
+
+        margin-bottom: 20px;
+
+        padding-bottom: 5px;
+
+        overflow-x: auto;
+
+        overflow-y: hidden;
+
+        scrollbar-width: none;
+
+        -webkit-overflow-scrolling: touch;
+
+    }
+
+    .sgp-category-filters::-webkit-scrollbar {
+
+        display: none;
+
+    }
+
+    .sgp-category-btn {
+
+        flex: 0 0 auto;
+
+        min-height: 35px;
+
+        padding: 7px 13px;
+
+        border-radius: 8px;
+
+        font-size: 10px;
+
+    }
+
+
+    /* PROJECT COUNT */
+
+    .sgp-project-toolbar {
+
+        margin-bottom: 13px;
+
+    }
+
+    .sgp-project-count {
+
+        font-size: 11px;
+
+    }
+
+
+    /* ======================================
+       PROJECT CARDS
+       ONE COLUMN
+    ====================================== */
+
+    .sgp-project-grid {
+
+        display: grid;
+
+        grid-template-columns:
+            minmax(0,1fr);
+
+        gap: 18px;
+
+    }
+
+
+    .sgp-project-card {
+
+        width: 100%;
+
+        border-radius: 15px;
+
+    }
+
+
+    /* PROJECT IMAGE */
+
+    .sgp-project-image {
+
+        width: 100%;
+
+        aspect-ratio: 16 / 9;
+
+    }
+
+
+    .sgp-project-badge {
+
+        top: 11px;
+
+        left: 11px;
+
+        padding: 6px 10px;
+
+        font-size: 9px;
+
+    }
+
+
+    .sgp-image-number {
+
+        right: 11px;
+
+        bottom: 10px;
+
+        font-size: 14px;
+
+    }
+
+
+    /* CARD BODY */
+
+    .sgp-project-content {
+
+        padding: 14px 14px 13px;
+
+    }
+
+
+    .sgp-project-topline {
+
+        margin-bottom: 8px;
+
+    }
+
+
+    .sgp-project-category {
+
+        padding: 5px 9px;
+
+        font-size: 9px;
+
+    }
+
+
+    .sgp-featured-label {
+
+        font-size: 9px;
+
+    }
+
+
+    .sgp-project-content h3 {
+
+        font-size: 17px;
+
+        line-height: 1.3;
+
+    }
+
+
+    .sgp-project-description {
+
+        min-height: 0;
+
+        margin: 7px 0 13px;
+
+        font-size: 11px;
+
+        line-height: 1.55;
+
+    }
+
+
+    /* FOOTER */
+
+    .sgp-project-footer {
+
+        padding-top: 11px;
+
+    }
+
+    .sgp-project-status,
+    .sgp-project-indicator {
+
+        font-size: 9px;
+
+    }
+
+
+    /* EMPTY STATE */
+
+    .sgp-empty-state {
+
+        padding: 38px 16px;
+
+    }
+
+}
+
+
+/* =====================================================
+   SMALL MOBILE
+   BELOW 390px
+===================================================== */
+
+@media (max-width:390px) {
+
+    .sgp-container {
+
+        width: calc(100% - 24px);
+
+    }
+
+    .sgp-projects {
+
+        padding: 40px 0 50px;
+
+    }
+
+    .sgp-heading h2 {
+
+        font-size: 29px;
+
+    }
+
+    .sgp-heading p {
+
+        font-size: 11px;
+
+    }
+
+    .sgp-status-btn {
+
+        min-height: 36px;
+
+        padding: 7px 10px;
+
+        font-size: 9px;
+
+    }
+
+    .sgp-category-btn {
+
+        min-height: 33px;
+
+        padding: 6px 11px;
+
+        font-size: 9px;
+
+    }
+
+    .sgp-project-content {
+
+        padding: 12px;
+
+    }
+
+    .sgp-project-content h3 {
+
+        font-size: 15px;
+
+    }
+
+    .sgp-project-description {
+
+        font-size: 10px;
+
+    }
+
+}
+
+
+/* =====================================================
+   EXTRA SMALL MOBILE
+   BELOW 340px
+===================================================== */
+
+@media (max-width:339px) {
+
+    .sgp-container {
+
+        width: calc(100% - 20px);
+
+    }
+
+    .sgp-heading h2 {
+
+        font-size: 27px;
+
+    }
+
+    .sgp-project-badge {
+
+        font-size: 8px;
+
+    }
+
+    .sgp-project-content h3 {
+
+        font-size: 14px;
+
+    }
+
+}
+
+
+/* =====================================================
+   REDUCED MOTION
+===================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sgp-projects *,
+    .sgp-projects *::before,
+    .sgp-projects *::after {
+
+        animation: none !important;
+
+        transition: none !important;
+
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ==========================================================
+   SHREE GARUDA CONSTRUCTION
+   FOOTER RESPONSIVE CSS
+========================================================== */
+
+
+/* ==========================================================
+   TABLET
+   768px - 1100px
+========================================================== */
+
+@media (min-width:768px) and (max-width:1100px) {
+
+    .sgf-footer {
+
+        background-position: center;
+
+        background-size: cover;
+
+    }
+
+    .sgf-footer-main {
+
+        padding: 45px 0 35px;
+
+    }
+
+    .sgf-footer-container,
+    .sgf-bottom-container {
+
+        width: calc(100% - 45px);
+
+    }
+
+
+    /* TWO COLUMNS */
+
+    .sgf-footer-grid {
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap: 35px 28px;
+
+    }
+
+
+    /* COLUMNS */
+
+    .sgf-links-column,
+    .sgf-services-column,
+    .sgf-office-column {
+
+        padding-left: 20px;
+
+    }
+
+
+    /* LOGO */
+
+    .sgf-logo-link {
+
+        max-width: 190px;
+
+    }
+
+    .sgf-logo {
+
+        max-height: 180px;
+
+    }
+
+
+    /* HEADINGS */
+
+    .sgf-column-heading {
+
+        font-size: 21px;
+
+    }
+
+
+    /* SERVICES */
+
+    .sgf-service-grid {
+
+        grid-template-columns:
+            repeat(3,minmax(0,1fr));
+
+        gap: 9px;
+
+    }
+
+    .sgf-service-tile {
+
+        min-height: 82px;
+
+        font-size: 10px;
+
+    }
+
+
+    /* MAP */
+
+    .sgf-map-wrapper {
+
+        height: 145px;
+
+    }
+
+
+    /* BOTTOM */
+
+    .sgf-bottom-container {
+
+        justify-content: center;
+
+        gap: 16px 25px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   MOBILE
+   BELOW 767px
+========================================================== */
+
+@media (max-width:767px) {
+
+    .sgf-footer {
+
+        width: 100%;
+
+        background-color: #FFFFFF;
+
+        background-position: left bottom;
+
+        background-size: auto 420px;
+
+        background-repeat: no-repeat;
+
+    }
+
+
+    /* MAIN FOOTER */
+
+    .sgf-footer-main {
+
+        padding: 40px 0 32px;
+
+        background: rgba(255,255,255,.82);
+
+    }
+
+
+    .sgf-footer-container,
+    .sgf-bottom-container {
+
+        width: calc(100% - 32px);
+
+    }
+
+
+    /* SINGLE COLUMN */
+
+    .sgf-footer-grid {
+
+        display: grid;
+
+        grid-template-columns:
+            minmax(0,1fr);
+
+        gap: 30px;
+
+    }
+
+
+    /* BRAND */
+
+    .sgf-brand-column {
+
+        padding-bottom: 24px;
+
+        border-bottom: 1px solid rgba(134,18,27,.17);
+
+        text-align: center;
+
+    }
+
+    .sgf-logo-link {
+
+        max-width: 175px;
+
+        margin: 0 auto 8px;
+
+    }
+
+    .sgf-logo {
+
+        max-height: 170px;
+
+    }
+
+    .sgf-brand-description {
+
+        max-width: 330px;
+
+        font-size: 12px;
+
+    }
+
+    .sgf-brand-features {
+
+        gap: 6px;
+
+    }
+
+
+    /* QUICK LINKS */
+
+    .sgf-links-column,
+    .sgf-services-column,
+    .sgf-office-column {
+
+        padding: 0;
+
+        border-left: 0;
+
+    }
+
+    .sgf-links-column {
+
+        padding-bottom: 23px;
+
+        border-bottom: 1px solid rgba(134,18,27,.17);
+
+    }
+
+    .sgf-column-heading {
+
+        margin-bottom: 10px;
+
+        font-size: 21px;
+
+    }
+
+    .sgf-heading-line {
+
+        width: 48px;
+
+        height: 3px;
+
+        margin-bottom: 17px;
+
+    }
+
+
+    /* QUICK LINK TWO-COLUMN LAYOUT */
+
+    .sgf-quick-links {
+
+        display: grid;
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap: 0 14px;
+
+    }
+
+    .sgf-quick-links li {
+
+        margin-bottom: 14px;
+
+    }
+
+    .sgf-quick-links a {
+
+        font-size: 12px;
+
+        gap: 8px;
+
+    }
+
+    .sgf-quick-links a span {
+
+        font-size: 22px;
+
+    }
+
+
+    /* SERVICES */
+
+    .sgf-service-grid {
+
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+
+        gap: 9px;
+
+    }
+
+    .sgf-service-tile {
+
+        min-height: 83px;
+
+        padding: 10px 7px;
+
+        gap: 6px;
+
+        font-size: 10px;
+
+        border-radius: 11px;
+
+    }
+
+    .sgf-service-icon {
+
+        width: 31px;
+
+        height: 31px;
+
+    }
+
+
+    /* OFFICE */
+
+    .sgf-office-column {
+
+        padding-top: 24px;
+
+        border-top: 1px solid rgba(134,18,27,.17);
+
+    }
+
+    .sgf-office-address {
+
+        font-size: 12px;
+
+        line-height: 1.7;
+
+    }
+
+    .sgf-map-wrapper {
+
+        height: 185px;
+
+        border-radius: 12px;
+
+    }
+
+
+    /* CONTACT */
+
+    .sgf-contact-details {
+
+        gap: 12px;
+
+        margin-top: 15px;
+
+    }
+
+    .sgf-contact-item {
+
+        font-size: 11px;
+
+    }
+
+    .sgf-contact-icon {
+
+        width: 33px;
+
+        height: 33px;
+
+        flex-basis: 33px;
+
+    }
+
+
+    /* BOTTOM BAR */
+
+    .sgf-bottom-bar {
+
+        padding: 23px 0;
+
+    }
+
+    .sgf-bottom-container {
+
+        flex-direction: column;
+
+        align-items: center;
+
+        justify-content: center;
+
+        text-align: center;
+
+        gap: 16px;
+
+    }
+
+    .sgf-copyright {
+
+        font-size: 10px;
+
+        line-height: 1.6;
+
+    }
+
+    .sgf-legal-links {
+
+        justify-content: center;
+
+        flex-wrap: wrap;
+
+        gap: 15px;
+
+    }
+
+    .sgf-legal-links a {
+
+        font-size: 10px;
+
+    }
+
+    .sgf-social-section {
+
+        flex-direction: column;
+
+        gap: 11px;
+
+    }
+
+    .sgf-social-section > span {
+
+        font-size: 12px;
+
+    }
+
+    .sgf-social-links {
+
+        gap: 10px;
+
+    }
+
+    .sgf-social-links a {
+
+        width: 34px;
+
+        height: 34px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   SMALL MOBILE
+   BELOW 390px
+========================================================== */
+
+@media (max-width:390px) {
+
+    .sgf-footer-container,
+    .sgf-bottom-container {
+
+        width: calc(100% - 24px);
+
+    }
+
+    .sgf-footer-grid {
+
+        gap: 25px;
+
+    }
+
+    .sgf-logo-link {
+
+        max-width: 155px;
+
+    }
+
+    .sgf-logo {
+
+        max-height: 155px;
+
+    }
+
+    .sgf-column-heading {
+
+        font-size: 19px;
+
+    }
+
+    .sgf-quick-links {
+
+        gap: 0 8px;
+
+    }
+
+    .sgf-quick-links a {
+
+        font-size: 11px;
+
+    }
+
+    .sgf-service-tile {
+
+        min-height: 76px;
+
+        font-size: 9px;
+
+    }
+
+    .sgf-service-icon {
+
+        width: 28px;
+
+        height: 28px;
+
+    }
+
+    .sgf-map-wrapper {
+
+        height: 165px;
+
+    }
+
+    .sgf-contact-item {
+
+        font-size: 10px;
+
+    }
+
+    .sgf-social-links {
+
+        gap: 8px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   EXTRA SMALL MOBILE
+   BELOW 340px
+========================================================== */
+
+@media (max-width:339px) {
+
+    .sgf-service-grid {
+
+        gap: 7px;
+
+    }
+
+    .sgf-service-tile {
+
+        min-height: 72px;
+
+        padding: 7px 4px;
+
+        font-size: 8px;
+
+    }
+
+    .sgf-quick-links a {
+
+        font-size: 10px;
+
+    }
+
+    .sgf-contact-item {
+
+        font-size: 9px;
+
+    }
+
+}
+
+
+/* ==========================================================
+   REDUCED MOTION
+========================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .sgf-footer *,
+    .sgf-footer *::before,
+    .sgf-footer *::after {
+
+        transition: none !important;
+
+        animation: none !important;
+
+    }
+
+}
